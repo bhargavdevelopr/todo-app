@@ -20,7 +20,7 @@ while True:
             todos.append(new_todo)
             functions.write_todos(todos)
         case sg.WIN_CLOSED:
-            break;
+            break
 
 
 window.close()

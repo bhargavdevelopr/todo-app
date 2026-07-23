@@ -1,13 +1,11 @@
 play the game 
-Great day to plan a trip
-New TodoFix the ComputerHello Bhargav
-Make dinner
-Make Soup
-clean the code
+destroy the carclean the code
 Master Java
 Master Python
 Master React
-yukti kapoor
-sakshi vaidya
+Indhu Priyanka
 yesha rughani
 Hello
+generate a new game
+Plan the trip
+kill the opponent in the game 
